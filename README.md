@@ -71,7 +71,7 @@ ETL pipeline and CLI for cryptocurrency data: pulls from the CoinGecko API with 
 
 ## 🎓 Education & Certifications
 
-- **BSc in Data Science and Engineering**, ULPGC (final year)
+- **Bachelor's Degree in Data Science and Engineering**, ULPGC (final year)
 - **English B2** (Oxford)
 - **Google Practical AI for Marketing** · Google (2026)
 - **Power BI Intermediate** · Santander Open Academy (2026)
